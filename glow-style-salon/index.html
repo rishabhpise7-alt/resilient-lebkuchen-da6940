@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Glow & Style Salon - Premier hair, skincare, and royal bridal salon in Shahapur, Belagavi, Karnataka. Certified master stylists, 100% UV sterilization, authentic products. Book your appointment online today!">
+  <meta name="keywords" content="salon in belagavi, luxury salon shahapur, haircut belagavi, hair spa, balayage, bridal makeup belagavi, facial glow, beard styling, mantesh nagar salon">
+  <meta name="author" content="Glow & Style Salon">
+  
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:title" content="Glow & Style Salon | Your Style, Our Passion | Luxury Salon in Belagavi">
+  <meta property="og:description" content="Experience premium hair care, glowing skincare & royal bridal beauty in Shahapur, Belagavi.">
+  <meta property="og:image" content="assets/images/hero_banner.jpg">
+  <meta property="og:type" content="website">
+  
+  <title>Glow & Style Salon | Your Style, Our Passion | Luxury Salon & Spa Belagavi</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Local Business Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Glow & Style Salon",
+    "image": "assets/images/hero_banner.jpg",
+    "telephone": "+919845012345",
+    "email": "contact@glowandstylesalon-demo.com",
+    "priceRange": "₹399 - ₹19999",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop 04 & 05, Mantesh Nagar Main Road, Near Old PB Road",
+      "addressLocality": "Shahapur, Belagavi",
+      "addressRegion": "Karnataka",
+      "postalCode": "590003",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 15.8361234,
+      "longitude": 74.5021234
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Sunday"],
+        "opens": "09:00",
+        "closes": "20:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "520"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="top-announcement-bar">
+    <div class="container announcement-content">
+      <span><i class="fa-solid fa-sparkles text-gold"></i> Belagavi's Premier Luxury Salon & Spa in Shahapur | Book Online & Get Instant Confirmation Pass!</span>
+      <div class="announcement-contacts">
+        <a href="tel:+919845012345"><i class="fa-solid fa-phone"></i> +91 98450 12345</a>
+        <a href="#contact"><i class="fa-solid fa-location-dot"></i> Shahapur, Belagavi</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="Glow & Style Salon Home">
+        <div class="logo-icon"><i class="fa-solid fa-scissors"></i></div>
+        <div class="logo-text-wrap">
+          <span class="logo-title js-logo-title">GLOW & STYLE</span>
+          <span class="logo-subtitle js-logo-subtitle">LUXURY SALON & SPA</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#offers" class="nav-link">Special Offers</a></li>
+          <li><a href="#services" class="nav-link">Services & Prices</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#appointment" class="nav-link">Book Now</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta-group">
+        <a href="#appointment" class="btn btn-sm btn-gold">
+          <i class="fa-regular fa-calendar-check"></i> Book Now
+        </a>
+        <a href="#" class="btn btn-sm btn-whatsapp js-whatsapp-link" aria-label="WhatsApp Us" title="WhatsApp Us">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+      </div>
+
+      <button id="mobile-toggle-btn" class="mobile-toggle" aria-label="Open navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div id="mobile-drawer-overlay" class="mobile-drawer-overlay"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-header">
+      <div class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-scissors"></i></div>
+        <span class="logo-title js-logo-title">GLOW & STYLE</span>
+      </div>
+      <button id="drawer-close-btn" class="drawer-close-btn" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <ul class="mobile-nav-links">
+      <li><a href="#home" class="mobile-nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="#offers" class="mobile-nav-link"><i class="fa-solid fa-tag"></i> Special Offers</a></li>
+      <li><a href="#services" class="mobile-nav-link"><i class="fa-solid fa-scissors"></i> Services & Prices</a></li>
+      <li><a href="#about" class="mobile-nav-link"><i class="fa-solid fa-user-group"></i> About & Stylists</a></li>
+      <li><a href="#gallery" class="mobile-nav-link"><i class="fa-solid fa-images"></i> Photo Gallery</a></li>
+      <li><a href="#reviews" class="mobile-nav-link"><i class="fa-solid fa-star"></i> Client Reviews</a></li>
+      <li><a href="#faq" class="mobile-nav-link"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+      <li><a href="#appointment" class="mobile-nav-link"><i class="fa-solid fa-calendar-days"></i> Book Appointment</a></li>
+      <li><a href="#contact" class="mobile-nav-link"><i class="fa-solid fa-location-dot"></i> Contact & Hours</a></li>
+    </ul>
+
+    <div style="margin-top: 2rem; display: flex; flex-direction: column; gap: 0.75rem;">
+      <a href="#appointment" class="btn btn-gold" style="width: 100%;">
+        <i class="fa-regular fa-calendar-check"></i> Book Appointment
+      </a>
+      <a href="#" class="btn btn-whatsapp js-whatsapp-link" style="width: 100%;">
+        <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+      </a>
+      <a href="#" class="btn btn-call js-call-link" style="width: 100%;">
+        <i class="fa-solid fa-phone"></i> Call Now
+      </a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- SECTION 1: HOME / HERO -->
+    <section id="home" class="hero">
+      <img src="assets/images/hero_banner.jpg" alt="Glow & Style Luxury Salon Interior Belagavi" class="hero-bg-media">
+      
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-badge">
+              <i class="fa-solid fa-crown"></i> Shahapur, Belagavi's Premier Luxury Salon
+            </div>
+            
+            <h1 id="hero-title" class="hero-title">
+              <span class="text-gold">Glow & Style Salon</span>
+            </h1>
+
+            <p id="hero-tagline" class="hero-tagline">"Your Style, Our Passion"</p>
+
+            <p id="hero-description" class="hero-description">
+              Experience world-class hair care, glowing facial aesthetics & royal HD bridal beauty crafted by certified master stylists in Shahapur, Belagavi.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#appointment" class="btn btn-lg btn-gold">
+                <i class="fa-regular fa-calendar-check"></i> Book Appointment
+              </a>
+              <a href="#" class="btn btn-lg btn-whatsapp js-whatsapp-link">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+              </a>
+              <a href="#" class="btn btn-lg btn-call js-call-link">
+                <i class="fa-solid fa-phone"></i> Call Now
+              </a>
+            </div>
+
+            <!-- Stats Counter Bar -->
+            <div id="hero-stats-grid" class="hero-stats-grid">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+
+          <!-- Hero Right Widget Card -->
+          <div class="hero-widget-card">
+            <div class="hero-widget-header">
+              <div class="widget-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <div>
+                <h3 class="hero-widget-title">Why Choose Us?</h3>
+                <p class="text-muted" style="font-size: 0.85rem;">Luxury pampering guaranteed in Shahapur</p>
+              </div>
+            </div>
+
+            <ul class="widget-checklist">
+              <li><i class="fa-solid fa-circle-check"></i> 100% Hospital-Grade UV Sterilized Tools</li>
+              <li><i class="fa-solid fa-circle-check"></i> Authentic L'Oréal, Olaplex & MAC Products</li>
+              <li><i class="fa-solid fa-circle-check"></i> Certified Master Stylists with 10+ Yrs Exp.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Private VIP Suites for Bridal & Consultation</li>
+              <li><i class="fa-solid fa-circle-check"></i> Complimentary Artisanal Teas & Refreshments</li>
+            </ul>
+
+            <a href="#services" class="btn btn-outline-gold" style="width: 100%;">
+              Explore Services & Prices <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SPECIAL OFFERS -->
+    <section id="offers" class="offers-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Exclusive Deals</span>
+          <h2 class="section-title">Special <span class="text-gold">Salon Offers</span></h2>
+          <p class="section-description">
+            Take advantage of our limited-time seasonal packages and promotional discounts in Belagavi.
+          </p>
+        </div>
+
+        <div id="offers-grid" class="offers-grid">
+          <!-- Dynamically populated from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SERVICES & PRICING -->
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Our Menu</span>
+          <h2 class="section-title">Signature Salon <span class="text-gold">Services & Prices</span></h2>
+          <p class="section-description">
+            Choose from our wide array of hair, skin, bridal, and grooming treatments. All prices are transparent and inclusive of taxes in INR (₹).
+          </p>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <div class="services-control-bar">
+          <div class="search-box-wrap">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" id="services-search-input" class="services-search-input" placeholder="Search hair cut, facial, bridal, balayage...">
+          </div>
+          <div id="services-filter-tabs" class="services-filter-tabs">
+            <!-- Dynamically generated categories -->
+          </div>
+        </div>
+
+        <!-- Services Grid -->
+        <div id="services-grid" class="services-grid">
+          <!-- Dynamically populated from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ABOUT & STYLISTS -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-stack">
+            <img src="assets/images/service_haircut.jpg" alt="Master Stylist at Glow & Style Salon Shahapur Belagavi" class="about-main-img" loading="lazy">
+            <div class="about-experience-badge">
+              <span class="badge-years">7+</span>
+              <span class="badge-text">Years in<br>Belagavi</span>
+            </div>
+          </div>
+
+          <div>
+            <span class="section-subtitle">About Us</span>
+            <h2 id="about-story-title" class="section-title">Redefining Hair & Beauty Excellence</h2>
+            <p id="about-story-text" class="section-description" style="margin-bottom: 1.5rem;">
+              Established in 2018 at Mantesh Nagar, Shahapur, Glow & Style Salon was born with a single vision: to bring world-class salon experiences and authentic international beauty products to Belagavi.
+            </p>
+
+            <div id="about-features-grid" class="about-features-grid">
+              <!-- Dynamically populated from config -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Stylists Team Showcase -->
+        <div style="margin-top: 5rem;">
+          <div class="section-header" style="margin-bottom: 2.5rem;">
+            <span class="section-subtitle">Meet The Artists</span>
+            <h2 class="section-title">Our Certified <span class="text-gold">Master Stylists</span></h2>
+            <p class="section-description">
+              Passionate, creative professionals dedicated to giving you the look of your dreams in Shahapur, Belagavi.
+            </p>
+          </div>
+
+          <div id="stylists-grid" class="stylists-grid">
+            <!-- Dynamically populated from config -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: GALLERY -->
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Portfolio</span>
+          <h2 class="section-title">Salon Ambience & <span class="text-gold">Transformations</span></h2>
+          <p class="section-description">
+            Take a visual tour of our luxury interior, happy clients, and stunning hair & bridal makeovers.
+          </p>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid">
+          <!-- Dynamically populated from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox-modal" class="lightbox-modal" aria-label="Image Preview Modal">
+      <div class="lightbox-content">
+        <span id="lightbox-close" class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Gallery Preview" class="lightbox-img">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <!-- SECTION 6: REVIEWS -->
+    <section id="reviews" class="reviews-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Testimonials</span>
+          <h2 class="section-title">What Our <span class="text-gold">Clients Say</span></h2>
+          <p class="section-description">
+            Read feedback from our valued clients in Belagavi who trust us for their hair, skincare, and bridal look.
+          </p>
+        </div>
+
+        <!-- DEMO NOTICE BANNER -->
+        <div id="reviews-demo-notice" class="demo-badge-banner">
+          📢 DEMO NOTICE: The customer reviews below are sample fictional testimonials provided for layout presentation purposes.
+        </div>
+
+        <div id="reviews-grid" class="reviews-grid">
+          <!-- Dynamically populated from config.js -->
+        </div>
+
+        <div style="text-align: center; margin-top: 2.5rem;">
+          <button id="add-review-modal-btn" class="btn btn-outline-gold">
+            <i class="fa-solid fa-pen"></i> Leave a Demo Review
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADD DEMO REVIEW MODAL -->
+    <div id="review-modal" class="modal-backdrop" aria-label="Add Demo Review Modal">
+      <div class="confirmation-card" style="max-width: 500px; text-align: left;">
+        <h3 class="font-serif" style="font-size: 1.5rem; margin-bottom: 0.5rem;">Leave a Demo Review</h3>
+        <p class="text-muted" style="font-size: 0.85rem; margin-bottom: 1.25rem;">
+          Test how new client reviews appear dynamically on the site!
+        </p>
+
+        <form id="demo-review-form">
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label for="review-author" class="form-label">Your Name</label>
+            <input type="text" id="review-author" class="form-control" placeholder="e.g. Radhika Deshpande" required>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label for="review-location" class="form-label">Location in Belagavi</label>
+            <input type="text" id="review-location" class="form-control" placeholder="e.g. Shahapur, Belagavi" required>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label for="review-service" class="form-label">Service Taken</label>
+            <input type="text" id="review-service" class="form-control" placeholder="e.g. 24K Gold Facial" required>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label class="form-label">Rating</label>
+            <select id="review-rating" class="form-control" required>
+              <option value="5">★★★★★ (5 Stars - Outstanding)</option>
+              <option value="4">★★★★☆ (4 Stars - Great)</option>
+            </select>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 1.5rem;">
+            <label for="review-text" class="form-label">Review Comment</label>
+            <textarea id="review-text" class="form-control" rows="3" placeholder="Share your experience..." required></textarea>
+          </div>
+
+          <div style="display: flex; gap: 0.75rem;">
+            <button type="button" id="review-modal-cancel" class="btn btn-outline-gold" style="flex: 1;">Cancel</button>
+            <button type="submit" class="btn btn-gold" style="flex: 1;">Submit Review</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- SECTION 7: FAQ ACCORDION -->
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Got Questions?</span>
+          <h2 class="section-title">Frequently Asked <span class="text-gold">Questions</span></h2>
+          <p class="section-description">
+            Find answers to common questions regarding appointments, salon products, and bridal bookings in Shahapur Belagavi.
+          </p>
+        </div>
+
+        <div id="faq-accordion" class="faq-accordion">
+          <!-- Dynamically populated from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: APPOINTMENT BOOKING -->
+    <section id="appointment" class="appointment-section">
+      <div class="container">
+        <div class="appointment-wrapper">
+          <div class="section-header" style="margin-bottom: 2.5rem;">
+            <span class="section-subtitle">Online Booking</span>
+            <h2 class="section-title">Book Your <span class="text-gold">Appointment</span></h2>
+            <p class="section-description">
+              Select your preferred service, date, time slot, and stylist. Our system will instantly generate your booking confirmation pass!
+            </p>
+          </div>
+
+          <form id="appointment-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="appointment-name" class="form-label">
+                  <i class="fa-solid fa-user"></i> Full Name *
+                </label>
+                <input type="text" id="appointment-name" class="form-control" placeholder="e.g. Ananya Sharma" required>
+              </div>
+
+              <div class="form-group">
+                <label for="appointment-mobile" class="form-label">
+                  <i class="fa-solid fa-mobile-screen"></i> Mobile Number *
+                </label>
+                <input type="tel" id="appointment-mobile" class="form-control" placeholder="e.g. +91 98450 12345" required>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="appointment-service" class="form-label">
+                  <i class="fa-solid fa-scissors"></i> Select Service *
+                </label>
+                <select id="appointment-service" class="form-control" required>
+                  <!-- Populated from config -->
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="appointment-stylist" class="form-label">
+                  <i class="fa-solid fa-user-gear"></i> Preferred Stylist (Optional)
+                </label>
+                <select id="appointment-stylist" class="form-control">
+                  <option value="any">Any Available Master Stylist</option>
+                  <!-- Populated dynamically -->
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="appointment-date" class="form-label">
+                  <i class="fa-solid fa-calendar-day"></i> Preferred Date *
+                </label>
+                <input type="date" id="appointment-date" class="form-control" required>
+              </div>
+
+              <div class="form-group full-width">
+                <label class="form-label">
+                  <i class="fa-solid fa-clock"></i> Preferred Time Slot *
+                </label>
+                <div id="time-slots-container" class="time-slots-container">
+                  <!-- Dynamically populated slot buttons -->
+                </div>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="appointment-notes" class="form-label">
+                  <i class="fa-solid fa-comment-dots"></i> Special Requests / Promo Code (Optional)
+                </label>
+                <textarea id="appointment-notes" class="form-control" rows="3" placeholder="Enter promo code (e.g. WELCOME15) or hair/skin notes..."></textarea>
+              </div>
+            </div>
+
+            <!-- Price Estimate Box -->
+            <div id="booking-price-estimate-bar" class="booking-price-estimate-bar">
+              <div>
+                <span class="text-muted" style="font-size: 0.85rem;">Estimated Investment:</span>
+                <div id="estimate-price-value" class="estimate-price-value">₹599</div>
+              </div>
+              <div class="text-muted" style="font-size: 0.85rem;">
+                <i class="fa-solid fa-shield-check text-gold"></i> Pay at Salon after Service
+              </div>
+            </div>
+
+            <p class="demo-privacy-notice">
+              ✨ <strong>Demo Mode:</strong> No sensitive personal data is stored or transmitted. Submitting will generate an instant digital appointment pass.
+            </p>
+
+            <div style="margin-top: 2rem; text-align: center;">
+              <button type="submit" class="btn btn-lg btn-gold" style="width: 100%; max-width: 420px;">
+                <i class="fa-solid fa-check-circle"></i> Generate & Confirm Booking Pass
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING CONFIRMATION MODAL -->
+    <div id="confirmation-modal" class="modal-backdrop" aria-label="Booking Confirmation">
+      <div class="confirmation-card">
+        <div class="success-icon-wrap">
+          <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <h3 class="font-serif" style="font-size: 1.8rem; margin-bottom: 0.25rem;">Booking Confirmed!</h3>
+        <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 1rem;">
+          Your digital appointment pass has been issued for <strong>Glow & Style Salon</strong>.
+        </p>
+
+        <div id="booking-summary-box" class="booking-summary-box">
+          <!-- Summary rows populated dynamically -->
+        </div>
+
+        <p style="font-size: 0.8rem; color: var(--gold-light); margin-bottom: 1.25rem;">
+          📢 Demo Notice: This is a fictional confirmation pass for demonstration purposes.
+        </p>
+
+        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+          <a id="js-share-whatsapp-btn" href="#" class="btn btn-whatsapp" style="width: 100%;">
+            <i class="fa-brands fa-whatsapp"></i> Send Pass to Salon WhatsApp
+          </a>
+          <button id="close-confirmation-btn" class="btn btn-outline-gold" style="width: 100%;">
+            Close & Return to Website
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 9: CONTACT & MAP -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Visit Us</span>
+          <h2 class="section-title">Get In <span class="text-gold">Touch</span></h2>
+          <p class="section-description">
+            Find our location in Shahapur Belagavi, phone numbers, working hours, and map directions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Cards -->
+          <div class="contact-info-cards">
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-content">
+                <h4>Phone Number</h4>
+                <p id="contact-phone"><!-- Populated --></p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <div class="info-content">
+                <h4>WhatsApp Inquiry</h4>
+                <p id="contact-whatsapp"><!-- Populated --></p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="info-content">
+                <h4>Email Address</h4>
+                <p id="contact-email"><!-- Populated --></p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="info-content">
+                <h4>Opening Hours</h4>
+                <div id="contact-hours"><!-- Populated --></div>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="info-content">
+                <h4>Salon Address</h4>
+                <p id="contact-address"><!-- Populated --></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Maps Container -->
+          <div class="map-container">
+            <iframe id="google-maps-iframe" title="Glow & Style Salon Shahapur Belagavi Google Maps Location" loading="lazy" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo" style="margin-bottom: 1rem;">
+            <div class="logo-icon"><i class="fa-solid fa-scissors"></i></div>
+            <div class="logo-text-wrap">
+              <span class="logo-title js-logo-title">GLOW & STYLE</span>
+              <span class="logo-subtitle js-logo-subtitle">LUXURY SALON & SPA</span>
+            </div>
+          </a>
+          <p>
+            Your premier destination for high-fashion haircuts, glowing skincare, and royal bridal beauty in Shahapur, Belagavi, Karnataka.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="social-btn js-whatsapp-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#offers">Special Offers</a></li>
+            <li><a href="#services">Services & Prices</a></li>
+            <li><a href="#about">About & Stylists</a></li>
+            <li><a href="#gallery">Photo Gallery</a></li>
+            <li><a href="#reviews">Client Reviews</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Popular Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Haircut & Styling</a></li>
+            <li><a href="#services">Deep Hair Spa</a></li>
+            <li><a href="#services">Balayage & Color</a></li>
+            <li><a href="#services">Royal HD Bridal Makeup</a></li>
+            <li><a href="#services">24K Gold Facial</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Demo Project Details</h4>
+          <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1rem;">
+            Created as a premium salon demo presentation. Fully responsive for phones, tablets & desktops.
+          </p>
+          <a href="#appointment" class="btn btn-sm btn-gold">
+            <i class="fa-solid fa-calendar"></i> Book Demo Appointment
+          </a>
+        </div>
+      </div>
+
+      <!-- FOOTER DEMO DISCLAIMER BANNER -->
+      <div class="footer-demo-disclaimer">
+        <i class="fa-solid fa-circle-info"></i> <strong>DEMO DISCLAIMER:</strong> Glow & Style Salon is a fictional demonstration business located in Shahapur, Mantesh Nagar, Belagavi, Karnataka. Phone numbers, customer reviews, prices, and appointments are for client demonstration purposes only.
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; <span id="current-year">2026</span> <strong class="js-logo-title">GLOW & STYLE SALON</strong>. All Rights Reserved. Built as a fictional salon demo.
+        </div>
+        <div class="footer-legal-links">
+          <a href="#" id="privacy-policy-link">Privacy Policy</a>
+          <a href="#" id="terms-link">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LEGAL TERMS MODAL -->
+  <div id="legal-modal" class="modal-backdrop" aria-label="Legal Document">
+    <div class="confirmation-card" style="text-align: left;">
+      <h3 id="legal-modal-title" class="font-serif" style="font-size: 1.5rem; margin-bottom: 1rem;">Legal Policy</h3>
+      <div id="legal-modal-body" style="font-size: 0.9rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.8rem; margin-bottom: 1.5rem;">
+        <!-- Dynamic content -->
+      </div>
+      <button id="legal-modal-close" class="btn btn-gold" style="width: 100%;">Understood</button>
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="#" class="floating-whatsapp js-whatsapp-link" aria-label="Chat with us on WhatsApp" title="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="back-to-top" class="back-to-top" aria-label="Scroll back to top" title="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Configuration and Script files -->
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

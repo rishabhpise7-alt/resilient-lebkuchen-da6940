@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>DealNest — Buy. Sell. Discover. | India's Modern Classifieds Marketplace</title>
+  <meta name="description" content="DealNest is India's modern classifieds marketplace to buy and sell used & new smartphones, electronics, cars, bikes, furniture, property and services near you. 100% Free Seller Calling!">
+  <meta name="keywords" content="DealNest, classifieds India, buy and sell, used phones, second hand cars, Belagavi marketplace, Bengaluru classifieds, free ads India">
+  
+  <!-- Favicon / App Icon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230F172A'/><path d='M30 65 L50 25 L70 65 Z' fill='none' stroke='%230D9488' stroke-width='8' stroke-linejoin='round'/><circle cx='50' cy='52' r='10' fill='%232563EB'/><path d='M38 72 C 42 78, 58 78, 62 72' stroke='%23F59E0B' stroke-width='6' stroke-linecap='round' fill='none'/></svg>">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="DealNest — Buy. Sell. Discover.">
+  <meta property="og:description" content="India's modern classifieds platform. Free seller calling, verified sellers, local deals.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Canvas Confetti for Celebration Effects -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- App Container -->
+  <div id="app" class="app-root">
+    
+    <!-- Top Header Navigation -->
+    <header class="dn-navbar" id="dnNavbar">
+      <div class="dn-container nav-wrapper">
+        
+        <!-- Brand Logo -->
+        <a href="#home" class="dn-brand" id="brandLogo">
+          <div class="brand-symbol">
+            <svg viewBox="0 0 100 100" class="logo-svg">
+              <defs>
+                <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#2563EB" />
+                  <stop offset="100%" stop-color="#0D9488" />
+                </linearGradient>
+                <linearGradient id="nestGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#F59E0B" />
+                  <stop offset="100%" stop-color="#10B981" />
+                </linearGradient>
+              </defs>
+              <rect width="100" height="100" rx="26" fill="#0F172A" />
+              <!-- Outer Nest / Pin Outline -->
+              <path d="M30 68 L50 24 L70 68 Z" fill="none" stroke="url(#logoGrad)" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+              <!-- Center Deal Circle / Pin Drop -->
+              <circle cx="50" cy="52" r="11" fill="url(#logoGrad)" />
+              <circle cx="50" cy="52" r="4" fill="#FFFFFF" />
+              <!-- Curved Nest Arch Base -->
+              <path d="M36 75 C 42 81, 58 81, 64 75" stroke="url(#nestGrad)" stroke-width="7" stroke-linecap="round" fill="none" />
+            </svg>
+          </div>
+          <div class="brand-text-group">
+            <span class="brand-name">Deal<span class="brand-accent">Nest</span></span>
+            <span class="brand-tagline">BUY. SELL. DISCOVER.</span>
+          </div>
+        </a>
+
+        <!-- Location Selector Trigger -->
+        <button class="dn-location-btn" id="locSelectorBtn" title="Select Location">
+          <i class="fa-solid fa-location-dot loc-icon"></i>
+          <div class="loc-text">
+            <span class="loc-label">Location</span>
+            <span class="loc-value" id="currentLocDisplay">Belagavi, KA</span>
+          </div>
+          <i class="fa-solid fa-chevron-down loc-arrow"></i>
+        </button>
+
+        <!-- Header Search Bar (Desktop View) -->
+        <div class="dn-nav-search" id="navSearchWrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="navSearchInput" placeholder="Search smartphones, cars, bikes, furniture..." autocomplete="off">
+          <button class="search-clear-btn hidden" id="navSearchClear"><i class="fa-solid fa-xmark"></i></button>
+          <button class="search-submit-btn" id="navSearchSubmit"><i class="fa-solid fa-arrow-right"></i></button>
+          
+          <!-- Live Auto-Suggest Dropdown -->
+          <div class="search-suggestions hidden" id="searchSuggestions">
+            <div class="suggestion-header">Popular Searches in <span id="suggestLocName">Belagavi</span></div>
+            <div class="suggestion-chips" id="popularChips">
+              <span class="chip-item" data-query="iPhone 13"><i class="fa-solid fa-fire text-amber"></i> iPhone 13</span>
+              <span class="chip-item" data-query="Royal Enfield"><i class="fa-solid fa-motorcycle"></i> Royal Enfield</span>
+              <span class="chip-item" data-query="Sofa Set"><i class="fa-solid fa-couch"></i> Sofa Set</span>
+              <span class="chip-item" data-query="2 BHK Apartment"><i class="fa-solid fa-building"></i> 2 BHK Rent</span>
+            </div>
+            <div class="suggestion-list" id="suggestList"></div>
+          </div>
+        </div>
+
+        <!-- Action Items (Desktop & Mobile) -->
+        <div class="dn-nav-actions">
+          
+          <!-- Dark/Light Theme Toggle -->
+          <button class="nav-action-btn" id="themeToggleBtn" title="Toggle Light/Dark Theme">
+            <i class="fa-solid fa-moon moon-icon"></i>
+            <i class="fa-solid fa-sun sun-icon"></i>
+          </button>
+
+          <!-- Notifications Bell -->
+          <button class="nav-action-btn icon-badge-btn" id="notificationsBtn" title="Notifications">
+            <i class="fa-regular fa-bell"></i>
+            <span class="badge-count" id="notifBadgeCount">3</span>
+          </button>
+
+          <!-- Favorites Quick Link -->
+          <button class="nav-action-btn icon-badge-btn desktop-only" id="navFavoritesBtn" title="Saved Favorites">
+            <i class="fa-regular fa-heart"></i>
+            <span class="badge-count" id="favBadgeCount">0</span>
+          </button>
+
+          <!-- Messages Quick Link -->
+          <button class="nav-action-btn icon-badge-btn desktop-only" id="navMessagesBtn" title="Messages">
+            <i class="fa-regular fa-comments"></i>
+            <span class="badge-count" id="chatBadgeCount">2</span>
+          </button>
+
+          <!-- Admin Panel Button -->
+          <button class="nav-action-btn admin-badge-btn" id="adminToggleBtn" title="Admin Dashboard">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span class="admin-label desktop-only">Admin</span>
+          </button>
+
+          <!-- Dynamic User Profile / Login Area -->
+          <div class="profile-dropdown-wrapper" id="navProfileWrapper">
+            <!-- Dynamically populated by renderNavProfileArea() -->
+          </div>
+
+          <!-- PROMINENT SELL NOW BUTTON -->
+          <a href="#post-ad" class="dn-sell-btn" id="navSellBtn">
+            <i class="fa-solid fa-plus sell-icon"></i>
+            <span class="sell-text">SELL NOW</span>
+          </a>
+
+        </div>
+
+      </div>
+    </header>
+
+    <!-- Main View Container (Dynamic Views Rendered Here) -->
+    <main class="dn-main-content" id="mainContent">
+      <!-- Dynamic Views: Home, Search, ProductDetails, PostAd, Profile, Chat, Admin, Safety, Monetization -->
+    </main>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav class="dn-bottom-nav" id="bottomNav">
+      <a href="#home" class="bottom-tab active" data-tab="home">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+      </a>
+      <a href="#search" class="bottom-tab" data-tab="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <span>Explore</span>
+      </a>
+      
+      <!-- Prominent Center Sell FAB -->
+      <a href="#post-ad" class="bottom-sell-fab" title="Post Free Ad">
+        <div class="fab-circle">
+          <i class="fa-solid fa-plus"></i>
+        </div>
+        <span class="fab-label">SELL</span>
+      </a>
+
+      <a href="#chat" class="bottom-tab" data-tab="chat">
+        <div class="tab-icon-wrapper">
+          <i class="fa-solid fa-comments"></i>
+          <span class="tab-badge" id="bottomChatBadge">2</span>
+        </div>
+        <span>Chats</span>
+      </a>
+      <a href="#profile" class="bottom-tab" data-tab="profile">
+        <i class="fa-solid fa-user"></i>
+        <span>Account</span>
+      </a>
+    </nav>
+
+    <!-- Global Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <!-- Modals Overlay Container -->
+    <div id="modalOverlay" class="modal-overlay hidden">
+      <div class="modal-card-box" id="modalBox">
+        <!-- Dynamic Modal Content (Location Selector, Call Seller, Report Listing, Payment Checkout, Image Lightbox) -->
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Application Logic Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
